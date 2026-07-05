@@ -1,8 +1,0 @@
-{
-  "name": "pinehope-oauth",
-  "version": "1.0.0",
-  "private": true,
-  "dependencies": {
-    "oauth-worker": "^1.0.0"
-  }
-}
